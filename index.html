@@ -4,9 +4,101 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>rsscool-cv</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="pictures/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>RSSCOOL-CV</h1>
+  <div class="wrapper">
+    <header>
+      <div class="left-wrapper"></div>
+      <div class="header-info">
+        <img class="my-foto" src="pictures/my-picture.jpg" alt="my foto">
+        <section class="contact">
+          <h2>CONTACT</h2>
+          <p>+1(888)234-56-78</p>
+          <p>naumenko.aleksey@gmail.com</p>
+          <p>@Sfincs2023</p>
+        </section>
+        <div class="name">
+          <h3>Rolling Scopes School student</h3>
+          <h1>Oleksii Naumenko</h1>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="left-wrapper">
+        <ul>
+          <li>
+            <h2>EDUCATION</h2>
+            <p>Master’s degree in Economics. 2000 - 2006 ZGIA.</p>
+          </li>
+          <li>
+            <h2>SKILLS</h2>
+            <ul>
+              <li class="list">Programming Languages</li>
+              <li class="list">Development Tools</li>
+              <li class="list">Web Development</li>
+              <li class="list">Code Quality</li>
+              <li class="list">Version Control</li>
+              <li class="list">Development Methodologies</li>
+            </ul>
+          </li>
+          <li>
+            <h2>LANGUAGES</h2>
+            <ul>
+              <li class="list">Ukrainian</li>
+              <li class="list">Russian</li>
+              <li class="list">English</li>
+              <li class="list">Spanish</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="right-wrapper">
+        <ul>
+          <li>
+            <h2>ABOUT ME</h2>
+            <p>My primary goal is to become a proficient web developer, focusing on both front-end and back-end. I am dedicated to building interactive, user-friendly web applications and continuously improving my coding skills.</p>
+            <ul>
+              <li class="list"><span class="bold">Priorities Learning and Growth:</span> I am committed to continuous learning and adapting to new technologies. <span class="bold">Quality:</span> I strive to write clean, efficient, and maintainable code. <span class="bold">Problem-Solving:</span> I enjoy tackling challenges and finding innovative solutions.</li>
+              <li class="list"><span class="bold">Strengths: Analytical Skills:</span> My background in economics has honed my ability to analyze data and make informed decisions. <span class="bold">Adaptability:</span> I quickly adapt to new tools, frameworks, and environments. <span class="bold">Attention to Detail:</span> I ensure high-quality output by paying close attention to details. <span class="bold">Collaboration:</span> I work well in team settings, valuing communication and collaboration.</li>
+            </ul>
+          </li>
+          <li>
+            <h2>EXPERIENCE</h2>
+            <p>While I am currently focused on studying JavaScript and building personal projects, my background in economics provides a solid foundation in analytical thinking and problem-solving. I am actively working on improving my coding skills and applying new concepts through various projects.</p>
+          </li>
+          <li>
+            <h2>CODE</h2>
+            <pre class="code__example">
+              <code>
+  function maskify(cc) {
+
+    if (cc.length &lt;= 4) {
+      return cc;
+    }
+
+    return cc.slice(0, -4).replace(/./g, '#') + cc.slice(-4);
+  }
+              </code>
+            </pre>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer>
+      <a class="github-link" href="https://github.com/Sfincs2023" target="_blank">My github</a>
+      <p>2026</p>
+      <a href="https://rs.school/" target="_blank">
+        <img src="pictures/mentors-wanted.webp" alt="rs school logo">
+      </a>
+    </footer>
+  </div>
 </body>
 </html>
